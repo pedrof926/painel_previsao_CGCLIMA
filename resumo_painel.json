@@ -1,197 +1,37 @@
 {
-  "data_atualizacao": "08/12/2026 10:34",
+  "data_atualizacao": "10/12/2026 09:56",
   "fonte": "ECMWF HRES",
   "recorte": "Brasil",
-  "periodo": "09/12/2026 a 14/12/2026",
+  "periodo": "11/12/2026 a 16/12/2026",
   "datas": {
-    "2026-12-09": {
-      "data": "2026-12-09",
-      "data_br": "09/12/2026",
-      "maior_precipitacao_mm": 75.8,
-      "maior_tmax_c": 40.7,
-      "menor_tmin_c": 10.8,
-      "maior_tmed_c": 34.0,
-      "menor_ur_min_pct": 16.0,
-      "menor_ur_med_pct": 29.6,
-      "maior_vento_medio_ms": 7.2,
-      "maior_vento_max_ms": 10.3,
-      "municipios_ur_abaixo_30": 401,
-      "maior_precipitacao_local": {
-        "cd_mun": "1300631",
-        "municipio": "Beruri",
-        "uf": "AM",
-        "lat": -5.25,
-        "lon": -62.25,
-        "valor": 75.8
-      },
-      "media_precipitacao_mm": 5.4,
-      "maior_tmax_local": {
-        "cd_mun": "2208304",
-        "municipio": "Piracuruca",
-        "uf": "PI",
-        "lat": -3.75,
-        "lon": -41.75,
-        "valor": 40.7
-      },
-      "menor_tmin_local": {
-        "cd_mun": "4218905",
-        "municipio": "Urubici",
-        "uf": "SC",
-        "lat": -28.0,
-        "lon": -49.5,
-        "valor": 10.8
-      },
-      "maior_tmed_local": {
-        "cd_mun": "2200301",
-        "municipio": "Alto Longá",
-        "uf": "PI",
-        "lat": -5.5,
-        "lon": -42.0,
-        "valor": 34.0
-      },
-      "menor_ur_min_local": {
-        "cd_mun": "2918407",
-        "municipio": "Juazeiro",
-        "uf": "BA",
-        "lat": -9.75,
-        "lon": -40.5,
-        "valor": 16.0
-      },
-      "menor_ur_med_local": {
-        "cd_mun": "2933604",
-        "municipio": "Xique-Xique",
-        "uf": "BA",
-        "lat": -11.25,
-        "lon": -43.0,
-        "valor": 29.6
-      },
-      "maior_vento_medio_kmh": 25.9,
-      "maior_vento_medio_local": {
-        "cd_mun": "2101707",
-        "municipio": "Barreirinhas",
-        "uf": "MA",
-        "lat": -2.5,
-        "lon": -43.0,
-        "valor": 7.2
-      },
-      "maior_vento_max_kmh": 37.1,
-      "maior_vento_max_local": {
-        "cd_mun": "4300001",
-        "municipio": "Área Operacional \"Lagoa Mirim\"",
-        "uf": "RS",
-        "lat": -32.75,
-        "lon": -53.0,
-        "valor": 10.3
-      }
-    },
-    "2026-12-10": {
-      "data": "2026-12-10",
-      "data_br": "10/12/2026",
-      "maior_precipitacao_mm": 124.4,
-      "maior_tmax_c": 40.9,
-      "menor_tmin_c": 13.6,
-      "maior_tmed_c": 34.0,
-      "menor_ur_min_pct": 13.3,
-      "menor_ur_med_pct": 28.9,
-      "maior_vento_medio_ms": 12.0,
-      "maior_vento_max_ms": 15.3,
-      "municipios_ur_abaixo_30": 471,
-      "maior_precipitacao_local": {
-        "cd_mun": "4311759",
-        "municipio": "Manoel Viana",
-        "uf": "RS",
-        "lat": -29.25,
-        "lon": -55.5,
-        "valor": 124.4
-      },
-      "media_precipitacao_mm": 5.8,
-      "maior_tmax_local": {
-        "cd_mun": "2208304",
-        "municipio": "Piracuruca",
-        "uf": "PI",
-        "lat": -4.0,
-        "lon": -41.5,
-        "valor": 40.9
-      },
-      "menor_tmin_local": {
-        "cd_mun": "4318622",
-        "municipio": "São José dos Ausentes",
-        "uf": "RS",
-        "lat": -28.5,
-        "lon": -49.75,
-        "valor": 13.6
-      },
-      "maior_tmed_local": {
-        "cd_mun": "2933604",
-        "municipio": "Xique-Xique",
-        "uf": "BA",
-        "lat": -11.25,
-        "lon": -43.0,
-        "valor": 34.0
-      },
-      "menor_ur_min_local": {
-        "cd_mun": "2913200",
-        "municipio": "Ibotirama",
-        "uf": "BA",
-        "lat": -11.75,
-        "lon": -43.25,
-        "valor": 13.3
-      },
-      "menor_ur_med_local": {
-        "cd_mun": "2902708",
-        "municipio": "Barra",
-        "uf": "BA",
-        "lat": -11.25,
-        "lon": -43.25,
-        "valor": 28.9
-      },
-      "maior_vento_medio_kmh": 43.2,
-      "maior_vento_medio_local": {
-        "cd_mun": "4300002",
-        "municipio": "Área Operacional \"Lagoa dos Patos\"",
-        "uf": "RS",
-        "lat": -31.0,
-        "lon": -51.25,
-        "valor": 12.0
-      },
-      "maior_vento_max_kmh": 55.1,
-      "maior_vento_max_local": {
-        "cd_mun": "4300002",
-        "municipio": "Área Operacional \"Lagoa dos Patos\"",
-        "uf": "RS",
-        "lat": -31.25,
-        "lon": -51.5,
-        "valor": 15.3
-      }
-    },
     "2026-12-11": {
       "data": "2026-12-11",
       "data_br": "11/12/2026",
-      "maior_precipitacao_mm": 98.4,
-      "maior_tmax_c": 40.8,
-      "menor_tmin_c": 14.5,
-      "maior_tmed_c": 34.1,
-      "menor_ur_min_pct": 13.2,
-      "menor_ur_med_pct": 30.1,
-      "maior_vento_medio_ms": 11.5,
-      "maior_vento_max_ms": 14.5,
-      "municipios_ur_abaixo_30": 463,
+      "maior_precipitacao_mm": 46.4,
+      "maior_tmax_c": 40.2,
+      "menor_tmin_c": 14.0,
+      "maior_tmed_c": 33.9,
+      "menor_ur_min_pct": 13.3,
+      "menor_ur_med_pct": 29.5,
+      "maior_vento_medio_ms": 13.2,
+      "maior_vento_max_ms": 16.1,
+      "municipios_ur_abaixo_30": 411,
       "maior_precipitacao_local": {
-        "cd_mun": "4315321",
-        "municipio": "Quevedos",
-        "uf": "RS",
-        "lat": -29.25,
-        "lon": -54.0,
-        "valor": 98.4
+        "cd_mun": "1302306",
+        "municipio": "Jutaí",
+        "uf": "AM",
+        "lat": -4.25,
+        "lon": -68.25,
+        "valor": 46.4
       },
-      "media_precipitacao_mm": 6.2,
+      "media_precipitacao_mm": 5.0,
       "maior_tmax_local": {
         "cd_mun": "2933604",
         "municipio": "Xique-Xique",
         "uf": "BA",
         "lat": -11.25,
         "lon": -43.0,
-        "valor": 40.8
+        "valor": 40.2
       },
       "menor_tmin_local": {
         "cd_mun": "4202503",
@@ -199,87 +39,7 @@
         "uf": "SC",
         "lat": -28.25,
         "lon": -49.75,
-        "valor": 14.5
-      },
-      "maior_tmed_local": {
-        "cd_mun": "2200954",
-        "municipio": "Aroeiras do Itaim",
-        "uf": "PI",
-        "lat": -7.25,
-        "lon": -41.5,
-        "valor": 34.1
-      },
-      "menor_ur_min_local": {
-        "cd_mun": "2909307",
-        "municipio": "Correntina",
-        "uf": "BA",
-        "lat": -13.5,
-        "lon": -45.0,
-        "valor": 13.2
-      },
-      "menor_ur_med_local": {
-        "cd_mun": "2909307",
-        "municipio": "Correntina",
-        "uf": "BA",
-        "lat": -13.5,
-        "lon": -44.75,
-        "valor": 30.1
-      },
-      "maior_vento_medio_kmh": 41.4,
-      "maior_vento_medio_local": {
-        "cd_mun": "4317301",
-        "municipio": "Santa Vitória do Palmar",
-        "uf": "RS",
-        "lat": -33.25,
-        "lon": -52.75,
-        "valor": 11.5
-      },
-      "maior_vento_max_kmh": 52.2,
-      "maior_vento_max_local": {
-        "cd_mun": "4300002",
-        "municipio": "Área Operacional \"Lagoa dos Patos\"",
-        "uf": "RS",
-        "lat": -31.25,
-        "lon": -51.5,
-        "valor": 14.5
-      }
-    },
-    "2026-12-12": {
-      "data": "2026-12-12",
-      "data_br": "12/12/2026",
-      "maior_precipitacao_mm": 90.6,
-      "maior_tmax_c": 40.5,
-      "menor_tmin_c": 14.5,
-      "maior_tmed_c": 34.8,
-      "menor_ur_min_pct": 16.2,
-      "menor_ur_med_pct": 29.1,
-      "maior_vento_medio_ms": 8.4,
-      "maior_vento_max_ms": 10.1,
-      "municipios_ur_abaixo_30": 437,
-      "maior_precipitacao_local": {
-        "cd_mun": "4219606",
-        "municipio": "Xavantina",
-        "uf": "SC",
-        "lat": -27.0,
-        "lon": -52.25,
-        "valor": 90.6
-      },
-      "media_precipitacao_mm": 6.8,
-      "maior_tmax_local": {
-        "cd_mun": "2933604",
-        "municipio": "Xique-Xique",
-        "uf": "BA",
-        "lat": -11.25,
-        "lon": -43.0,
-        "valor": 40.5
-      },
-      "menor_tmin_local": {
-        "cd_mun": "4318622",
-        "municipio": "São José dos Ausentes",
-        "uf": "RS",
-        "lat": -28.75,
-        "lon": -50.0,
-        "valor": 14.5
+        "valor": 14.0
       },
       "maior_tmed_local": {
         "cd_mun": "2207934",
@@ -287,79 +47,79 @@
         "uf": "PI",
         "lat": -8.25,
         "lon": -42.25,
-        "valor": 34.8
+        "valor": 33.9
       },
       "menor_ur_min_local": {
-        "cd_mun": "3171600",
-        "municipio": "Virgem da Lapa",
-        "uf": "MG",
-        "lat": -16.75,
-        "lon": -42.25,
-        "valor": 16.2
+        "cd_mun": "2921609",
+        "municipio": "Morpará",
+        "uf": "BA",
+        "lat": -11.75,
+        "lon": -43.0,
+        "valor": 13.3
       },
       "menor_ur_med_local": {
-        "cd_mun": "2917359",
-        "municipio": "Jaborandi",
-        "uf": "BA",
-        "lat": -14.25,
-        "lon": -45.75,
-        "valor": 29.1
+        "cd_mun": "2207934",
+        "municipio": "Pedro Laurentino",
+        "uf": "PI",
+        "lat": -8.25,
+        "lon": -42.25,
+        "valor": 29.5
       },
-      "maior_vento_medio_kmh": 30.2,
+      "maior_vento_medio_kmh": 47.5,
       "maior_vento_medio_local": {
-        "cd_mun": "2101707",
-        "municipio": "Barreirinhas",
-        "uf": "MA",
-        "lat": -2.5,
-        "lon": -43.0,
-        "valor": 8.4
+        "cd_mun": "4317301",
+        "municipio": "Santa Vitória do Palmar",
+        "uf": "RS",
+        "lat": -33.25,
+        "lon": -52.75,
+        "valor": 13.2
       },
-      "maior_vento_max_kmh": 36.4,
+      "maior_vento_max_kmh": 58.0,
       "maior_vento_max_local": {
-        "cd_mun": "2909901",
-        "municipio": "Curaçá",
-        "uf": "BA",
-        "lat": -9.0,
-        "lon": -39.5,
-        "valor": 10.1
+        "cd_mun": "4317301",
+        "municipio": "Santa Vitória do Palmar",
+        "uf": "RS",
+        "lat": -33.25,
+        "lon": -52.75,
+        "valor": 16.1
       }
     },
-    "2026-12-13": {
-      "data": "2026-12-13",
-      "data_br": "13/12/2026",
-      "maior_precipitacao_mm": 49.6,
-      "maior_tmax_c": 40.2,
-      "menor_tmin_c": 13.9,
-      "maior_tmed_c": 34.3,
-      "menor_ur_min_pct": 19.0,
-      "menor_ur_med_pct": 29.8,
-      "maior_vento_medio_ms": 9.9,
-      "maior_vento_max_ms": 12.1,
-      "municipios_ur_abaixo_30": 381,
+    "2026-12-12": {
+      "data": "2026-12-12",
+      "data_br": "12/12/2026",
+      "maior_precipitacao_mm": 87.5,
+      "maior_tmax_c": 39.2,
+      "menor_tmin_c": 12.4,
+      "maior_tmed_c": 33.1,
+      "menor_ur_min_pct": 12.9,
+      "menor_ur_med_pct": 28.8,
+      "maior_vento_medio_ms": 8.1,
+      "maior_vento_max_ms": 9.7,
+      "municipios_ur_abaixo_30": 363,
       "maior_precipitacao_local": {
-        "cd_mun": "4119251",
-        "municipio": "Pinhal de São Bento",
-        "uf": "PR",
-        "lat": -26.0,
-        "lon": -53.5,
-        "valor": 49.6
+        "cd_mun": "4314555",
+        "municipio": "Pirapó",
+        "uf": "RS",
+        "lat": -28.0,
+        "lon": -55.25,
+        "valor": 87.5
       },
-      "media_precipitacao_mm": 4.9,
+      "media_precipitacao_mm": 7.1,
       "maior_tmax_local": {
-        "cd_mun": "2202208",
-        "municipio": "Campo Maior",
-        "uf": "PI",
-        "lat": -4.75,
-        "lon": -42.25,
-        "valor": 40.2
+        "cd_mun": "3140852",
+        "municipio": "Matias Cardoso",
+        "uf": "MG",
+        "lat": -14.75,
+        "lon": -43.75,
+        "valor": 39.2
       },
       "menor_tmin_local": {
-        "cd_mun": "4303608",
-        "municipio": "Cambará do Sul",
+        "cd_mun": "4318622",
+        "municipio": "São José dos Ausentes",
         "uf": "RS",
-        "lat": -29.25,
-        "lon": -50.25,
-        "valor": 13.9
+        "lat": -28.5,
+        "lon": -49.75,
+        "valor": 12.4
       },
       "maior_tmed_local": {
         "cd_mun": "2933604",
@@ -367,71 +127,231 @@
         "uf": "BA",
         "lat": -11.25,
         "lon": -43.0,
+        "valor": 33.1
+      },
+      "menor_ur_min_local": {
+        "cd_mun": "3106507",
+        "municipio": "Berilo",
+        "uf": "MG",
+        "lat": -17.0,
+        "lon": -42.5,
+        "valor": 12.9
+      },
+      "menor_ur_med_local": {
+        "cd_mun": "2917359",
+        "municipio": "Jaborandi",
+        "uf": "BA",
+        "lat": -14.25,
+        "lon": -45.5,
+        "valor": 28.8
+      },
+      "maior_vento_medio_kmh": 29.2,
+      "maior_vento_medio_local": {
+        "cd_mun": "2101707",
+        "municipio": "Barreirinhas",
+        "uf": "MA",
+        "lat": -2.5,
+        "lon": -43.0,
+        "valor": 8.1
+      },
+      "maior_vento_max_kmh": 34.9,
+      "maior_vento_max_local": {
+        "cd_mun": "4317301",
+        "municipio": "Santa Vitória do Palmar",
+        "uf": "RS",
+        "lat": -33.25,
+        "lon": -52.75,
+        "valor": 9.7
+      }
+    },
+    "2026-12-13": {
+      "data": "2026-12-13",
+      "data_br": "13/12/2026",
+      "maior_precipitacao_mm": 71.8,
+      "maior_tmax_c": 39.7,
+      "menor_tmin_c": 11.9,
+      "maior_tmed_c": 33.9,
+      "menor_ur_min_pct": 18.9,
+      "menor_ur_med_pct": 31.0,
+      "maior_vento_medio_ms": 9.2,
+      "maior_vento_max_ms": 12.2,
+      "municipios_ur_abaixo_30": 348,
+      "maior_precipitacao_local": {
+        "cd_mun": "4310504",
+        "municipio": "Iraí",
+        "uf": "RS",
+        "lat": -27.25,
+        "lon": -53.25,
+        "valor": 71.8
+      },
+      "media_precipitacao_mm": 5.2,
+      "maior_tmax_local": {
+        "cd_mun": "2202604",
+        "municipio": "Castelo do Piauí",
+        "uf": "PI",
+        "lat": -5.25,
+        "lon": -41.75,
+        "valor": 39.7
+      },
+      "menor_tmin_local": {
+        "cd_mun": "4318622",
+        "municipio": "São José dos Ausentes",
+        "uf": "RS",
+        "lat": -28.75,
+        "lon": -50.0,
+        "valor": 11.9
+      },
+      "maior_tmed_local": {
+        "cd_mun": "2933604",
+        "municipio": "Xique-Xique",
+        "uf": "BA",
+        "lat": -11.25,
+        "lon": -43.0,
+        "valor": 33.9
+      },
+      "menor_ur_min_local": {
+        "cd_mun": "3109402",
+        "municipio": "Buritizeiro",
+        "uf": "MG",
+        "lat": -17.25,
+        "lon": -45.0,
+        "valor": 18.9
+      },
+      "menor_ur_med_local": {
+        "cd_mun": "3136959",
+        "municipio": "Juvenília",
+        "uf": "MG",
+        "lat": -14.5,
+        "lon": -44.0,
+        "valor": 31.0
+      },
+      "maior_vento_medio_kmh": 33.1,
+      "maior_vento_medio_local": {
+        "cd_mun": "4300002",
+        "municipio": "Área Operacional \"Lagoa dos Patos\"",
+        "uf": "RS",
+        "lat": -30.5,
+        "lon": -51.0,
+        "valor": 9.2
+      },
+      "maior_vento_max_kmh": 43.9,
+      "maior_vento_max_local": {
+        "cd_mun": "4300002",
+        "municipio": "Área Operacional \"Lagoa dos Patos\"",
+        "uf": "RS",
+        "lat": -30.75,
+        "lon": -51.25,
+        "valor": 12.2
+      }
+    },
+    "2026-12-14": {
+      "data": "2026-12-14",
+      "data_br": "14/12/2026",
+      "maior_precipitacao_mm": 115.7,
+      "maior_tmax_c": 40.3,
+      "menor_tmin_c": 15.6,
+      "maior_tmed_c": 34.3,
+      "menor_ur_min_pct": 15.6,
+      "menor_ur_med_pct": 31.6,
+      "maior_vento_medio_ms": 10.6,
+      "maior_vento_max_ms": 12.2,
+      "municipios_ur_abaixo_30": 426,
+      "maior_precipitacao_local": {
+        "cd_mun": "4315701",
+        "municipio": "Rio Pardo",
+        "uf": "RS",
+        "lat": -30.0,
+        "lon": -52.25,
+        "valor": 115.7
+      },
+      "media_precipitacao_mm": 6.4,
+      "maior_tmax_local": {
+        "cd_mun": "2923209",
+        "municipio": "Oliveira dos Brejinhos",
+        "uf": "BA",
+        "lat": -12.5,
+        "lon": -42.5,
+        "valor": 40.3
+      },
+      "menor_tmin_local": {
+        "cd_mun": "4202503",
+        "municipio": "Bom Jardim da Serra",
+        "uf": "SC",
+        "lat": -28.25,
+        "lon": -49.75,
+        "valor": 15.6
+      },
+      "maior_tmed_local": {
+        "cd_mun": "3140852",
+        "municipio": "Matias Cardoso",
+        "uf": "MG",
+        "lat": -14.75,
+        "lon": -43.75,
         "valor": 34.3
       },
       "menor_ur_min_local": {
-        "cd_mun": "3107307",
-        "municipio": "Bocaiúva",
-        "uf": "MG",
-        "lat": -17.5,
-        "lon": -44.0,
-        "valor": 19.0
+        "cd_mun": "2614006",
+        "municipio": "Serrita",
+        "uf": "PE",
+        "lat": -8.0,
+        "lon": -39.25,
+        "valor": 15.6
       },
       "menor_ur_med_local": {
-        "cd_mun": "2908101",
-        "municipio": "Cocos",
-        "uf": "BA",
-        "lat": -14.25,
-        "lon": -45.0,
-        "valor": 29.8
+        "cd_mun": "3140852",
+        "municipio": "Matias Cardoso",
+        "uf": "MG",
+        "lat": -14.75,
+        "lon": -43.75,
+        "valor": 31.6
       },
-      "maior_vento_medio_kmh": 35.6,
+      "maior_vento_medio_kmh": 38.2,
       "maior_vento_medio_local": {
         "cd_mun": "4300002",
         "municipio": "Área Operacional \"Lagoa dos Patos\"",
         "uf": "RS",
         "lat": -31.0,
         "lon": -51.25,
-        "valor": 9.9
+        "valor": 10.6
       },
-      "maior_vento_max_kmh": 43.6,
+      "maior_vento_max_kmh": 43.9,
       "maior_vento_max_local": {
         "cd_mun": "4300002",
         "municipio": "Área Operacional \"Lagoa dos Patos\"",
         "uf": "RS",
-        "lat": -31.5,
-        "lon": -51.75,
-        "valor": 12.1
+        "lat": -30.75,
+        "lon": -51.25,
+        "valor": 12.2
       }
     },
-    "2026-12-14": {
-      "data": "2026-12-14",
-      "data_br": "14/12/2026",
-      "maior_precipitacao_mm": 108.6,
-      "maior_tmax_c": 41.1,
-      "menor_tmin_c": 15.5,
-      "maior_tmed_c": 34.9,
-      "menor_ur_min_pct": 12.7,
-      "menor_ur_med_pct": 29.6,
-      "maior_vento_medio_ms": 10.4,
-      "maior_vento_max_ms": 13.3,
-      "municipios_ur_abaixo_30": 480,
+    "2026-12-15": {
+      "data": "2026-12-15",
+      "data_br": "15/12/2026",
+      "maior_precipitacao_mm": 113.8,
+      "maior_tmax_c": 40.3,
+      "menor_tmin_c": 15.6,
+      "maior_tmed_c": 34.2,
+      "menor_ur_min_pct": 12.2,
+      "menor_ur_med_pct": 31.8,
+      "maior_vento_medio_ms": 9.7,
+      "maior_vento_max_ms": 11.2,
+      "municipios_ur_abaixo_30": 391,
       "maior_precipitacao_local": {
-        "cd_mun": "4319802",
-        "municipio": "São Vicente do Sul",
+        "cd_mun": "4311718",
+        "municipio": "Maçambará",
         "uf": "RS",
-        "lat": -29.75,
-        "lon": -55.0,
-        "valor": 108.6
+        "lat": -29.0,
+        "lon": -55.75,
+        "valor": 113.8
       },
-      "media_precipitacao_mm": 6.5,
+      "media_precipitacao_mm": 7.2,
       "maior_tmax_local": {
-        "cd_mun": "2210409",
-        "municipio": "São Miguel do Tapuio",
-        "uf": "PI",
-        "lat": -5.75,
-        "lon": -42.0,
-        "valor": 41.1
+        "cd_mun": "2920205",
+        "municipio": "Malhada",
+        "uf": "BA",
+        "lat": -14.0,
+        "lon": -43.5,
+        "valor": 40.3
       },
       "menor_tmin_local": {
         "cd_mun": "3133006",
@@ -439,128 +359,208 @@
         "uf": "MG",
         "lat": -22.25,
         "lon": -44.75,
-        "valor": 15.5
+        "valor": 15.6
       },
       "maior_tmed_local": {
-        "cd_mun": "2933604",
-        "municipio": "Xique-Xique",
+        "cd_mun": "2920205",
+        "municipio": "Malhada",
         "uf": "BA",
-        "lat": -11.25,
-        "lon": -43.0,
-        "valor": 34.9
+        "lat": -14.0,
+        "lon": -43.5,
+        "valor": 34.2
       },
       "menor_ur_min_local": {
         "cd_mun": "2605707",
         "municipio": "Floresta",
         "uf": "PE",
         "lat": -8.5,
-        "lon": -38.0,
-        "valor": 12.7
+        "lon": -38.25,
+        "valor": 12.2
       },
       "menor_ur_med_local": {
-        "cd_mun": "3132107",
-        "municipio": "Itacarambi",
-        "uf": "MG",
-        "lat": -15.5,
-        "lon": -44.0,
-        "valor": 29.6
+        "cd_mun": "2920205",
+        "municipio": "Malhada",
+        "uf": "BA",
+        "lat": -14.0,
+        "lon": -43.5,
+        "valor": 31.8
       },
-      "maior_vento_medio_kmh": 37.4,
+      "maior_vento_medio_kmh": 34.9,
       "maior_vento_medio_local": {
-        "cd_mun": "4300002",
-        "municipio": "Área Operacional \"Lagoa dos Patos\"",
-        "uf": "RS",
-        "lat": -31.0,
-        "lon": -51.25,
-        "valor": 10.4
+        "cd_mun": "4209409",
+        "municipio": "Laguna",
+        "uf": "SC",
+        "lat": -28.5,
+        "lon": -48.75,
+        "valor": 9.7
       },
-      "maior_vento_max_kmh": 47.9,
+      "maior_vento_max_kmh": 40.3,
       "maior_vento_max_local": {
         "cd_mun": "4300002",
         "municipio": "Área Operacional \"Lagoa dos Patos\"",
         "uf": "RS",
-        "lat": -31.0,
+        "lat": -31.5,
+        "lon": -51.5,
+        "valor": 11.2
+      }
+    },
+    "2026-12-16": {
+      "data": "2026-12-16",
+      "data_br": "16/12/2026",
+      "maior_precipitacao_mm": 143.3,
+      "maior_tmax_c": 40.5,
+      "menor_tmin_c": 15.3,
+      "maior_tmed_c": 34.3,
+      "menor_ur_min_pct": 17.0,
+      "menor_ur_med_pct": 31.8,
+      "maior_vento_medio_ms": 8.1,
+      "maior_vento_max_ms": 10.5,
+      "municipios_ur_abaixo_30": 444,
+      "maior_precipitacao_local": {
+        "cd_mun": "5006903",
+        "municipio": "Porto Murtinho",
+        "uf": "MS",
+        "lat": -21.5,
+        "lon": -57.5,
+        "valor": 143.3
+      },
+      "media_precipitacao_mm": 7.1,
+      "maior_tmax_local": {
+        "cd_mun": "2305407",
+        "municipio": "Icó",
+        "uf": "CE",
+        "lat": -6.25,
+        "lon": -38.75,
+        "valor": 40.5
+      },
+      "menor_tmin_local": {
+        "cd_mun": "4202503",
+        "municipio": "Bom Jardim da Serra",
+        "uf": "SC",
+        "lat": -28.25,
+        "lon": -49.75,
+        "valor": 15.3
+      },
+      "maior_tmed_local": {
+        "cd_mun": "2930204",
+        "municipio": "Sento Sé",
+        "uf": "BA",
+        "lat": -10.25,
+        "lon": -42.0,
+        "valor": 34.3
+      },
+      "menor_ur_min_local": {
+        "cd_mun": "2918407",
+        "municipio": "Juazeiro",
+        "uf": "BA",
+        "lat": -9.5,
+        "lon": -40.0,
+        "valor": 17.0
+      },
+      "menor_ur_med_local": {
+        "cd_mun": "2930204",
+        "municipio": "Sento Sé",
+        "uf": "BA",
+        "lat": -10.25,
+        "lon": -42.0,
+        "valor": 31.8
+      },
+      "maior_vento_medio_kmh": 29.2,
+      "maior_vento_medio_local": {
+        "cd_mun": "4317301",
+        "municipio": "Santa Vitória do Palmar",
+        "uf": "RS",
+        "lat": -33.25,
+        "lon": -52.75,
+        "valor": 8.1
+      },
+      "maior_vento_max_kmh": 37.8,
+      "maior_vento_max_local": {
+        "cd_mun": "4300002",
+        "municipio": "Área Operacional \"Lagoa dos Patos\"",
+        "uf": "RS",
+        "lat": -30.75,
         "lon": -51.25,
-        "valor": 13.3
+        "valor": 10.5
       }
     }
   },
   "acumulado": {
-    "periodo": "09/12/2026 a 14/12/2026",
-    "maior_precipitacao_mm": 210.9,
-    "maior_tmax_c": 41.1,
-    "menor_tmin_c": 10.8,
-    "maior_tmed_c": 34.9,
-    "menor_ur_min_pct": 12.7,
-    "menor_ur_med_pct": 28.9,
-    "maior_vento_medio_ms": 12.0,
-    "maior_vento_max_ms": 15.3,
+    "periodo": "11/12/2026 a 16/12/2026",
+    "maior_precipitacao_mm": 224.6,
+    "maior_tmax_c": 40.5,
+    "menor_tmin_c": 11.9,
+    "maior_tmed_c": 34.3,
+    "menor_ur_min_pct": 12.2,
+    "menor_ur_med_pct": 28.8,
+    "maior_vento_medio_ms": 13.2,
+    "maior_vento_max_ms": 16.1,
     "maior_precipitacao_local": {
-      "cd_mun": "4311759",
-      "municipio": "Manoel Viana",
-      "uf": "RS",
-      "lat": -29.25,
-      "lon": -55.5,
-      "valor": 210.9
+      "cd_mun": "5006903",
+      "municipio": "Porto Murtinho",
+      "uf": "MS",
+      "lat": -21.5,
+      "lon": -57.5,
+      "valor": 224.6
     },
-    "media_precipitacao_mm": 35.5,
+    "media_precipitacao_mm": 38.0,
     "maior_tmax_local": {
-      "cd_mun": "2210409",
-      "municipio": "São Miguel do Tapuio",
-      "uf": "PI",
-      "lat": -5.75,
-      "lon": -42.0,
-      "valor": 41.1
+      "cd_mun": "2305407",
+      "municipio": "Icó",
+      "uf": "CE",
+      "lat": -6.25,
+      "lon": -38.75,
+      "valor": 40.5
     },
     "menor_tmin_local": {
-      "cd_mun": "4218905",
-      "municipio": "Urubici",
-      "uf": "SC",
-      "lat": -28.0,
-      "lon": -49.5,
-      "valor": 10.8
+      "cd_mun": "4318622",
+      "municipio": "São José dos Ausentes",
+      "uf": "RS",
+      "lat": -28.75,
+      "lon": -50.0,
+      "valor": 11.9
     },
     "maior_tmed_local": {
-      "cd_mun": "2933604",
-      "municipio": "Xique-Xique",
-      "uf": "BA",
-      "lat": -11.25,
-      "lon": -43.0,
-      "valor": 34.9
+      "cd_mun": "3140852",
+      "municipio": "Matias Cardoso",
+      "uf": "MG",
+      "lat": -14.75,
+      "lon": -43.75,
+      "valor": 34.3
     },
     "menor_ur_min_local": {
       "cd_mun": "2605707",
       "municipio": "Floresta",
       "uf": "PE",
       "lat": -8.5,
-      "lon": -38.0,
-      "valor": 12.7
+      "lon": -38.25,
+      "valor": 12.2
     },
     "menor_ur_med_local": {
-      "cd_mun": "2902708",
-      "municipio": "Barra",
+      "cd_mun": "2917359",
+      "municipio": "Jaborandi",
       "uf": "BA",
-      "lat": -11.25,
-      "lon": -43.25,
-      "valor": 28.9
+      "lat": -14.25,
+      "lon": -45.5,
+      "valor": 28.8
     },
-    "maior_vento_medio_kmh": 43.2,
+    "maior_vento_medio_kmh": 47.5,
     "maior_vento_medio_local": {
-      "cd_mun": "4300002",
-      "municipio": "Área Operacional \"Lagoa dos Patos\"",
+      "cd_mun": "4317301",
+      "municipio": "Santa Vitória do Palmar",
       "uf": "RS",
-      "lat": -31.0,
-      "lon": -51.25,
-      "valor": 12.0
+      "lat": -33.25,
+      "lon": -52.75,
+      "valor": 13.2
     },
-    "maior_vento_max_kmh": 55.1,
+    "maior_vento_max_kmh": 58.0,
     "maior_vento_max_local": {
-      "cd_mun": "4300002",
-      "municipio": "Área Operacional \"Lagoa dos Patos\"",
+      "cd_mun": "4317301",
+      "municipio": "Santa Vitória do Palmar",
       "uf": "RS",
-      "lat": -31.25,
-      "lon": -51.5,
-      "valor": 15.3
+      "lat": -33.25,
+      "lon": -52.75,
+      "valor": 16.1
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "data_atualizacao": "08/12/2026 10:36",
+  "data_atualizacao": "10/12/2026 09:57",
   "fonte": "ECMWF HRES + unidades de saúde + SGB",
   "criterio_diario": {
     "atencao_mm": 30,
@@ -21,118 +21,16 @@
     "sgb": "/home/pedro/Downloads/setor_risco_sgb_leve.geojson"
   },
   "datas": {
-    "2026-12-09": {
-      "data": "2026-12-09",
-      "data_br": "09/12/2026",
-      "por_tipo": {
-        "upa": {
-          "total": 749,
-          "chuva_atencao": 1,
-          "chuva_alerta": 0,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 33,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 10,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubs": {
-          "total": 49821,
-          "chuva_atencao": 121,
-          "chuva_alerta": 11,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 5032,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 816,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubsi": {
-          "total": 1470,
-          "chuva_atencao": 15,
-          "chuva_alerta": 2,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 101,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 8,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        }
-      },
-      "totais": {
-        "total_unidades": 52040,
-        "chuva_atencao": 137,
-        "chuva_alerta": 13,
-        "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 5166,
-        "vento_forte_ge_60_kmh": 0,
-        "sgb_alto_muito_alto": 834,
-        "chuva_alerta_e_sgb": 0,
-        "chuva_alto_impacto_e_sgb": 0
-      },
-      "texto_saude": "Na data selecionada (09/12/2026), foram identificadas 13 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 0 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 5166 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
-    },
-    "2026-12-10": {
-      "data": "2026-12-10",
-      "data_br": "10/12/2026",
-      "por_tipo": {
-        "upa": {
-          "total": 749,
-          "chuva_atencao": 8,
-          "chuva_alerta": 0,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 37,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 10,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubs": {
-          "total": 49821,
-          "chuva_atencao": 904,
-          "chuva_alerta": 58,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 5963,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 816,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubsi": {
-          "total": 1470,
-          "chuva_atencao": 21,
-          "chuva_alerta": 0,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 134,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 8,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        }
-      },
-      "totais": {
-        "total_unidades": 52040,
-        "chuva_atencao": 933,
-        "chuva_alerta": 58,
-        "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 6134,
-        "vento_forte_ge_60_kmh": 0,
-        "sgb_alto_muito_alto": 834,
-        "chuva_alerta_e_sgb": 0,
-        "chuva_alto_impacto_e_sgb": 0
-      },
-      "texto_saude": "Na data selecionada (10/12/2026), foram identificadas 58 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 0 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 6134 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
-    },
     "2026-12-11": {
       "data": "2026-12-11",
       "data_br": "11/12/2026",
       "por_tipo": {
         "upa": {
           "total": 749,
-          "chuva_atencao": 8,
+          "chuva_atencao": 0,
           "chuva_alerta": 0,
           "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 28,
+          "baixa_umidade_ur_lt_30": 27,
           "vento_forte_ge_60_kmh": 0,
           "sgb_alto_muito_alto": 10,
           "chuva_alerta_e_sgb": 0,
@@ -140,112 +38,10 @@
         },
         "ubs": {
           "total": 49821,
-          "chuva_atencao": 554,
-          "chuva_alerta": 36,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 4633,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 816,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubsi": {
-          "total": 1470,
-          "chuva_atencao": 12,
-          "chuva_alerta": 3,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 96,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 8,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        }
-      },
-      "totais": {
-        "total_unidades": 52040,
-        "chuva_atencao": 574,
-        "chuva_alerta": 39,
-        "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 4757,
-        "vento_forte_ge_60_kmh": 0,
-        "sgb_alto_muito_alto": 834,
-        "chuva_alerta_e_sgb": 0,
-        "chuva_alto_impacto_e_sgb": 0
-      },
-      "texto_saude": "Na data selecionada (11/12/2026), foram identificadas 39 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 0 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 4757 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
-    },
-    "2026-12-12": {
-      "data": "2026-12-12",
-      "data_br": "12/12/2026",
-      "por_tipo": {
-        "upa": {
-          "total": 749,
-          "chuva_atencao": 27,
-          "chuva_alerta": 5,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 25,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 10,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubs": {
-          "total": 49821,
-          "chuva_atencao": 1821,
-          "chuva_alerta": 446,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 4411,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 816,
-          "chuva_alerta_e_sgb": 10,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubsi": {
-          "total": 1470,
-          "chuva_atencao": 65,
-          "chuva_alerta": 35,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 41,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 8,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        }
-      },
-      "totais": {
-        "total_unidades": 52040,
-        "chuva_atencao": 1913,
-        "chuva_alerta": 486,
-        "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 4477,
-        "vento_forte_ge_60_kmh": 0,
-        "sgb_alto_muito_alto": 834,
-        "chuva_alerta_e_sgb": 10,
-        "chuva_alto_impacto_e_sgb": 0
-      },
-      "texto_saude": "Na data selecionada (12/12/2026), foram identificadas 486 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 10 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 4477 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
-    },
-    "2026-12-13": {
-      "data": "2026-12-13",
-      "data_br": "13/12/2026",
-      "por_tipo": {
-        "upa": {
-          "total": 749,
-          "chuva_atencao": 15,
+          "chuva_atencao": 140,
           "chuva_alerta": 0,
           "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 24,
-          "vento_forte_ge_60_kmh": 0,
-          "sgb_alto_muito_alto": 10,
-          "chuva_alerta_e_sgb": 0,
-          "chuva_alto_impacto_e_sgb": 0
-        },
-        "ubs": {
-          "total": 49821,
-          "chuva_atencao": 442,
-          "chuva_alerta": 10,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 4198,
+          "baixa_umidade_ur_lt_30": 4253,
           "vento_forte_ge_60_kmh": 0,
           "sgb_alto_muito_alto": 816,
           "chuva_alerta_e_sgb": 0,
@@ -256,7 +52,7 @@
           "chuva_atencao": 9,
           "chuva_alerta": 0,
           "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 59,
+          "baixa_umidade_ur_lt_30": 104,
           "vento_forte_ge_60_kmh": 0,
           "sgb_alto_muito_alto": 8,
           "chuva_alerta_e_sgb": 0,
@@ -265,16 +61,118 @@
       },
       "totais": {
         "total_unidades": 52040,
-        "chuva_atencao": 466,
-        "chuva_alerta": 10,
+        "chuva_atencao": 149,
+        "chuva_alerta": 0,
         "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 4281,
+        "baixa_umidade_ur_lt_30": 4384,
         "vento_forte_ge_60_kmh": 0,
         "sgb_alto_muito_alto": 834,
         "chuva_alerta_e_sgb": 0,
         "chuva_alto_impacto_e_sgb": 0
       },
-      "texto_saude": "Na data selecionada (13/12/2026), foram identificadas 10 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 0 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 4281 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
+      "texto_saude": "Na data selecionada (11/12/2026), foram identificadas 0 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 0 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 4384 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
+    },
+    "2026-12-12": {
+      "data": "2026-12-12",
+      "data_br": "12/12/2026",
+      "por_tipo": {
+        "upa": {
+          "total": 749,
+          "chuva_atencao": 15,
+          "chuva_alerta": 3,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 22,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 10,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubs": {
+          "total": 49821,
+          "chuva_atencao": 1505,
+          "chuva_alerta": 421,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 3392,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 816,
+          "chuva_alerta_e_sgb": 6,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubsi": {
+          "total": 1470,
+          "chuva_atencao": 63,
+          "chuva_alerta": 23,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 36,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 8,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        }
+      },
+      "totais": {
+        "total_unidades": 52040,
+        "chuva_atencao": 1583,
+        "chuva_alerta": 447,
+        "chuva_alto_impacto": 0,
+        "baixa_umidade_ur_lt_30": 3450,
+        "vento_forte_ge_60_kmh": 0,
+        "sgb_alto_muito_alto": 834,
+        "chuva_alerta_e_sgb": 6,
+        "chuva_alto_impacto_e_sgb": 0
+      },
+      "texto_saude": "Na data selecionada (12/12/2026), foram identificadas 447 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 6 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 3450 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
+    },
+    "2026-12-13": {
+      "data": "2026-12-13",
+      "data_br": "13/12/2026",
+      "por_tipo": {
+        "upa": {
+          "total": 749,
+          "chuva_atencao": 5,
+          "chuva_alerta": 0,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 19,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 10,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubs": {
+          "total": 49821,
+          "chuva_atencao": 509,
+          "chuva_alerta": 54,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 3552,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 816,
+          "chuva_alerta_e_sgb": 1,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubsi": {
+          "total": 1470,
+          "chuva_atencao": 31,
+          "chuva_alerta": 4,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 53,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 8,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        }
+      },
+      "totais": {
+        "total_unidades": 52040,
+        "chuva_atencao": 545,
+        "chuva_alerta": 58,
+        "chuva_alto_impacto": 0,
+        "baixa_umidade_ur_lt_30": 3624,
+        "vento_forte_ge_60_kmh": 0,
+        "sgb_alto_muito_alto": 834,
+        "chuva_alerta_e_sgb": 1,
+        "chuva_alto_impacto_e_sgb": 0
+      },
+      "texto_saude": "Na data selecionada (13/12/2026), foram identificadas 58 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 1 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 3624 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
     },
     "2026-12-14": {
       "data": "2026-12-14",
@@ -282,8 +180,8 @@
       "por_tipo": {
         "upa": {
           "total": 749,
-          "chuva_atencao": 16,
-          "chuva_alerta": 5,
+          "chuva_atencao": 22,
+          "chuva_alerta": 2,
           "chuva_alto_impacto": 0,
           "baixa_umidade_ur_lt_30": 36,
           "vento_forte_ge_60_kmh": 0,
@@ -293,10 +191,10 @@
         },
         "ubs": {
           "total": 49821,
-          "chuva_atencao": 1497,
-          "chuva_alerta": 440,
-          "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 5757,
+          "chuva_atencao": 1511,
+          "chuva_alerta": 213,
+          "chuva_alto_impacto": 11,
+          "baixa_umidade_ur_lt_30": 5140,
           "vento_forte_ge_60_kmh": 0,
           "sgb_alto_muito_alto": 816,
           "chuva_alerta_e_sgb": 2,
@@ -304,10 +202,10 @@
         },
         "ubsi": {
           "total": 1470,
-          "chuva_atencao": 52,
-          "chuva_alerta": 2,
+          "chuva_atencao": 23,
+          "chuva_alerta": 3,
           "chuva_alto_impacto": 0,
-          "baixa_umidade_ur_lt_30": 146,
+          "baixa_umidade_ur_lt_30": 132,
           "vento_forte_ge_60_kmh": 0,
           "sgb_alto_muito_alto": 8,
           "chuva_alerta_e_sgb": 0,
@@ -316,27 +214,129 @@
       },
       "totais": {
         "total_unidades": 52040,
-        "chuva_atencao": 1565,
-        "chuva_alerta": 447,
-        "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 5939,
+        "chuva_atencao": 1556,
+        "chuva_alerta": 218,
+        "chuva_alto_impacto": 11,
+        "baixa_umidade_ur_lt_30": 5308,
         "vento_forte_ge_60_kmh": 0,
         "sgb_alto_muito_alto": 834,
         "chuva_alerta_e_sgb": 2,
         "chuva_alto_impacto_e_sgb": 0
       },
-      "texto_saude": "Na data selecionada (14/12/2026), foram identificadas 447 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 2 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 5939 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
+      "texto_saude": "Na data selecionada (14/12/2026), foram identificadas 218 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 2 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 5308 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
+    },
+    "2026-12-15": {
+      "data": "2026-12-15",
+      "data_br": "15/12/2026",
+      "por_tipo": {
+        "upa": {
+          "total": 749,
+          "chuva_atencao": 17,
+          "chuva_alerta": 3,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 35,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 10,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubs": {
+          "total": 49821,
+          "chuva_atencao": 1590,
+          "chuva_alerta": 395,
+          "chuva_alto_impacto": 5,
+          "baixa_umidade_ur_lt_30": 5174,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 816,
+          "chuva_alerta_e_sgb": 1,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubsi": {
+          "total": 1470,
+          "chuva_atencao": 67,
+          "chuva_alerta": 8,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 157,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 8,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        }
+      },
+      "totais": {
+        "total_unidades": 52040,
+        "chuva_atencao": 1674,
+        "chuva_alerta": 406,
+        "chuva_alto_impacto": 5,
+        "baixa_umidade_ur_lt_30": 5366,
+        "vento_forte_ge_60_kmh": 0,
+        "sgb_alto_muito_alto": 834,
+        "chuva_alerta_e_sgb": 1,
+        "chuva_alto_impacto_e_sgb": 0
+      },
+      "texto_saude": "Na data selecionada (15/12/2026), foram identificadas 406 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 1 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 5366 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
+    },
+    "2026-12-16": {
+      "data": "2026-12-16",
+      "data_br": "16/12/2026",
+      "por_tipo": {
+        "upa": {
+          "total": 749,
+          "chuva_atencao": 19,
+          "chuva_alerta": 2,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 30,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 10,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubs": {
+          "total": 49821,
+          "chuva_atencao": 1645,
+          "chuva_alerta": 304,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 5723,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 816,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        },
+        "ubsi": {
+          "total": 1470,
+          "chuva_atencao": 85,
+          "chuva_alerta": 17,
+          "chuva_alto_impacto": 0,
+          "baixa_umidade_ur_lt_30": 166,
+          "vento_forte_ge_60_kmh": 0,
+          "sgb_alto_muito_alto": 8,
+          "chuva_alerta_e_sgb": 0,
+          "chuva_alto_impacto_e_sgb": 0
+        }
+      },
+      "totais": {
+        "total_unidades": 52040,
+        "chuva_atencao": 1749,
+        "chuva_alerta": 323,
+        "chuva_alto_impacto": 0,
+        "baixa_umidade_ur_lt_30": 5919,
+        "vento_forte_ge_60_kmh": 0,
+        "sgb_alto_muito_alto": 834,
+        "chuva_alerta_e_sgb": 0,
+        "chuva_alto_impacto_e_sgb": 0
+      },
+      "texto_saude": "Na data selecionada (16/12/2026), foram identificadas 323 unidades de saúde com precipitação diária ≥ 50 mm. Dessas, 0 também estão inseridas em setores SGB Alto/Muito alto. Além disso, 5919 unidades apresentam umidade relativa mínima < 30% e 0 apresentam velocidade máxima do vento ≥ 60 km/h."
     }
   },
   "acumulado": {
-    "periodo": "09/12/2026 a 14/12/2026",
+    "periodo": "11/12/2026 a 16/12/2026",
     "por_tipo": {
       "upa": {
         "total": 749,
-        "chuva_atencao": 22,
-        "chuva_alerta": 4,
+        "chuva_atencao": 33,
+        "chuva_alerta": 1,
         "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 57,
+        "baixa_umidade_ur_lt_30": 50,
         "vento_forte_ge_60_kmh": 0,
         "sgb_alto_muito_alto": 10,
         "chuva_alerta_e_sgb": 0,
@@ -344,21 +344,21 @@
       },
       "ubs": {
         "total": 49821,
-        "chuva_atencao": 2041,
-        "chuva_alerta": 351,
+        "chuva_atencao": 2803,
+        "chuva_alerta": 643,
         "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 8759,
+        "baixa_umidade_ur_lt_30": 8085,
         "vento_forte_ge_60_kmh": 0,
         "sgb_alto_muito_alto": 816,
-        "chuva_alerta_e_sgb": 3,
+        "chuva_alerta_e_sgb": 9,
         "chuva_alto_impacto_e_sgb": 0
       },
       "ubsi": {
         "total": 1470,
-        "chuva_atencao": 75,
-        "chuva_alerta": 23,
+        "chuva_atencao": 95,
+        "chuva_alerta": 30,
         "chuva_alto_impacto": 0,
-        "baixa_umidade_ur_lt_30": 167,
+        "baixa_umidade_ur_lt_30": 184,
         "vento_forte_ge_60_kmh": 0,
         "sgb_alto_muito_alto": 8,
         "chuva_alerta_e_sgb": 0,
@@ -367,15 +367,15 @@
     },
     "totais": {
       "total_unidades": 52040,
-      "chuva_atencao": 2138,
-      "chuva_alerta": 378,
+      "chuva_atencao": 2931,
+      "chuva_alerta": 674,
       "chuva_alto_impacto": 0,
-      "baixa_umidade_ur_lt_30": 8983,
+      "baixa_umidade_ur_lt_30": 8319,
       "vento_forte_ge_60_kmh": 0,
       "sgb_alto_muito_alto": 834,
-      "chuva_alerta_e_sgb": 3,
+      "chuva_alerta_e_sgb": 9,
       "chuva_alto_impacto_e_sgb": 0
     },
-    "texto_saude": "No período acumulado (09/12/2026 a 14/12/2026), foram identificadas 378 unidades de saúde com precipitação acumulada ≥ 150 mm. Dessas, 3 também estão inseridas em setores SGB Alto/Muito alto. No período, 8983 unidades tiveram umidade relativa mínima < 30% e 0 tiveram velocidade máxima do vento ≥ 60 km/h."
+    "texto_saude": "No período acumulado (11/12/2026 a 16/12/2026), foram identificadas 674 unidades de saúde com precipitação acumulada ≥ 150 mm. Dessas, 9 também estão inseridas em setores SGB Alto/Muito alto. No período, 8319 unidades tiveram umidade relativa mínima < 30% e 0 tiveram velocidade máxima do vento ≥ 60 km/h."
   }
 }
